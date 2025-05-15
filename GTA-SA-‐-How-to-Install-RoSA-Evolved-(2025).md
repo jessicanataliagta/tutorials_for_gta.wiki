@@ -21,7 +21,7 @@ I don't reply messages and comments on the public pages. You can talk with me an
 
 - To zoom on the images of this page you can zoom on your web browser (ctrl and "+" at same time) or click with left mouse button on top of the image and hit to open in a new tab.  
 
-- Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid steam or rockstar launcher reseting the game files.  
+- Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid Steam or Rockstar Launcher reseting the game files.  
 ![image](https://github.com/user-attachments/assets/57ee7175-345f-45ec-a9f0-208ee23542c9)  
 
 - You **NEED** to install the mod in a clean/fresh install of the game, you can put more mods on top of it later. If you install it into a game that already has mods, it can potentially lead to issues down the road. The install process is very easy and consists in basically extract files into the game folder. But you need to follow everything carefully and with attention.  
