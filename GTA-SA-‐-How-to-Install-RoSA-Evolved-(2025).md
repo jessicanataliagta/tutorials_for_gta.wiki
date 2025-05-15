@@ -33,7 +33,7 @@ Now your game is downgraded to the 1.0 version.
 ![image](https://github.com/user-attachments/assets/eb4647c9-e649-4bcf-9ae0-030db5155149)  
 4-Download [MixSets](https://www.mixmods.com.br/2022/03/sa-mixsets/) (password: mixmods.com.br) and extract to modloader folder.  
 ![image](https://github.com/user-attachments/assets/e89d603b-7e2d-4762-b848-3e70064932e2)  
-Note that the main thing that MixSets is doing here is increasing the memory streaming of the game.  
+Note that the main thing that MixSets is doing here is increasing the memory streaming of the game.    
 5-Open MixSets.ini with [Notepad++](https://notepad-plus-plus.org/downloads/) or the regular windows notepad (by setting notpad to open .ini files or just rename ini to txt, edit, then rename back to ini).
 Search for "StreamMemory" and set as "1024" and optionally you can search for "Anisotropic" and set as 8 or 16, this will put increase the detail of distant textures. Tip: to make searchs on notepad you can hit "CTRL + F" to make a fast search for word names.  
 ![image](https://github.com/user-attachments/assets/9f7a2342-02d4-460a-bce9-64467b819e99)  
@@ -43,5 +43,5 @@ Search for "StreamMemory" and set as "1024" and optionally you can search for "A
 ![image](https://github.com/user-attachments/assets/f110bfd1-f8bf-4c8d-9a3b-8be7f4ba7ea8)  
 8- Decrease the mod priority number, I set as 15, but you can select anything bellow 50.
 ![image](https://github.com/user-attachments/assets/89e4fe71-c6b1-4438-8a9e-0b4b550eb9a2)
-9- Quit the game and open again, now RoSA Evolved is installed in your game, enjoy!
+# **9- Quit the game and open again, now RoSA Evolved is installed in your game, enjoy!**
 ![image](https://github.com/user-attachments/assets/86ce4fec-dd6b-4f49-9a29-e28b0e788d76)
