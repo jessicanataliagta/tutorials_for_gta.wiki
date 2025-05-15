@@ -22,6 +22,10 @@ I don't reply messages and comments on the public pages. You can talk with me an
 
 - You **NEED** to install the mod in a clean/fresh install of the game, you can put more mods on top of it later. If you install it into a game that already has mods, it can potentially lead to issues down the road. The install process is very easy and consists in basically extract files into the game folder. But you need to follow everything carefully and with attention.  
 
+- The mod is made for the original version of the game, not for the mobile, definitive edition or console versions.  
+
+- There is a tutorial for SAMP at bottom of this page. And it's not possible to run the mod on MTA because of their memory limits.  
+
 ***
 
 Before anything, you need to make sure you have the version 1.0 of the game, because all mods are based on that version. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game.
