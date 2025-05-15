@@ -98,7 +98,7 @@ The install is just extract the mod folder into the game root folder and replace
 [Project2DFX](https://www.mixmods.com.br/2020/02/sa-project2dfx/)  
 This mod increases the draw distance of the lights and objects from the game. It may have a performance hit if your pc is weak.  
 ![image](https://github.com/user-attachments/assets/76b49113-5cf9-426f-bf9d-fef75494e152)  
-The install is just extract the mod folder into the modloader folder. As I said before, this mod comes with "Open Limit Adjuster".  
+The install is just extract the mod folder into the modloader folder. As I said before, this mod comes with "Open Limit Adjuster", so if you installed Open Limit Adjuster before, you need to replace with this one that comes with Project2DFX.  
 
 [Proper Fixes](https://www.mixmods.com.br/2025/01/sa-proper-fixes/)  
 This mod fixes over 5.000 bugs from the game map, also remasters some parts of the map while keeping the original game feeling.  
