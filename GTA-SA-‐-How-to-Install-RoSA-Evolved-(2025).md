@@ -24,7 +24,7 @@ Before anything, you need to make sure you have the version 1.0 of the game. If 
 ![image](https://github.com/user-attachments/assets/f110bfd1-f8bf-4c8d-9a3b-8be7f4ba7ea8)  
 6- Decrease the mod priority number, I set as 15, but you can select anything bellow 50.  
 To decrease the number, just put the mouse on top of "PRIORITY" and hit your keyboard left arrow.  
-![image](https://github.com/user-attachments/assets/89e4fe71-c6b1-4438-8a9e-0b4b550eb9a2)
+![image](https://github.com/user-attachments/assets/ca428c90-b6b0-4a32-a863-6f9804cc4c0f)  
 # **Quit the game and open again, now RoSA Evolved is installed in your game, enjoy!**
 ![image](https://github.com/user-attachments/assets/86ce4fec-dd6b-4f49-9a29-e28b0e788d76)
 If your game crashes or have other issues, you certainly made a mistake (like forgetting to increase the game memory on mixsets etc), Go back and do the process again with more attention or go on mixmods discord to get support.  
