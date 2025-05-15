@@ -61,7 +61,10 @@ To decrease the number, just put the mouse on top of "PRIORITY" and hit your key
 ![image](https://github.com/user-attachments/assets/89e4fe71-c6b1-4438-8a9e-0b4b550eb9a2)
 # **9- Quit the game and open again, now RoSA Evolved is installed in your game, enjoy!**
 ![image](https://github.com/user-attachments/assets/86ce4fec-dd6b-4f49-9a29-e28b0e788d76)
-If your game crashes or have other issues, you certanly made a mistake (like forgetting to increase the game memory on mixsets etc), as I said at begin of the tutorial, you need to  do the process with attention.
+If your game crashes or have other issues, you certanly made a mistake (like forgetting to increase the game memory on mixsets etc), as I said at begin of the tutorial, you need to  do the process with attention. Go back and do the process again with more attention or go on mixmods discord to get support.  
+
+# **[How to use RoSA Project Evolved in Samp**  
+To use the mod on SAMP, follow [this another tutorial page](https://forum.mixmods.com.br/f54-sobre-os-jogos/t8794-samp-tutorial-how-to-use-rosa-project-evolved-in-s).  
 
 # **OPTIONAL BUT RECOMMENDED MODS:**
 [Skygfx Extended](https://www.mixmods.com.br/2024/03/sa-skygfx/)  
