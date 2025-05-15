@@ -1,5 +1,16 @@
 # **Where to buy the game?**
-Rockstar is only selling the game on their storepage in a pack with the original trilogy, you can buy [here](https://store.rockstargames.com/game/buy-grand-theft-auto-the-trilogy).
+Rockstar is only selling the game on their storepage in a pack with the original trilogy, you can buy [here](https://store.rockstargames.com/game/buy-grand-theft-auto-the-trilogy).  
+
+# **If you have the original game DVD disc**
+If you have the original game DVD disc but don't have a DVD reader on your computer, you can buy a USB dvd reader.
+![image](https://github.com/user-attachments/assets/5c6ce77c-4dd7-4dfd-bf96-2ce396d1a876)  
+
+
+If you have a original DVD disc of the game but don't have a DVD reader on your computer or your DVD is too scratched (a very common situation), you can get a copy of the original DVD on "Miscellaneous-C" blog. Note it comes as a .ISO file, in recent versions of Windows 10 and above windows can open .iso by default, if you are in a older version, you need a .ISO reader app like [dtLite](https://www.daemon-tools.cc/por/home).  
+![image](https://github.com/user-attachments/assets/761fe2fc-2267-49dd-b795-76d32dd2465f)  
+
+
+
 # **Where to get the mod?**
 You can get the mod and have more details about it on the [official mod page](https://www.mixmods.com.br/2023/07/rosa-project-evolved-remaster-texturas-hd/) on MixMods website.
 # **Where to get support regarding the mod??**
