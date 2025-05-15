@@ -6,7 +6,7 @@ You can get the mod and have more details about it on the [official mod page](ht
 If the text tutorial, video tutorial and the readme files still didn't solved your issue, you can ask for help on [MixMods discord server](https://www.mixmods.com.br/2021/01/discord-mixmods/).
 I don't reply messages and comments on the public pages. You can talk with me and others on [RoSA page](https://discord.com/channels/793480791509565440/1106324022444175401) or in the [help channel](https://discord.com/channels/793480791509565440/796118450439061514) on discord.
 # **Very important notes**
-- Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid steam or rockstar launcher reseting the game files.
+- Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid steam or rockstar launcher reseting the game files.  
 ![image](https://github.com/user-attachments/assets/57ee7175-345f-45ec-a9f0-208ee23542c9)  
 
 - It's also highly recommended that you install the mod in a clean/fresh install of the game, you can put more mods on top of it later.
