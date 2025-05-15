@@ -33,7 +33,7 @@ I don't reply messages and comments on the public pages. You can talk with me an
 Before anything, you need to make sure you have the version 1.0 of the game, because all mods are based on that version. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game.
 
 # DOWNGRADING YOUR GAME VERSION
-1-  If your game version is from Steam or Rockstar Games Launcher, you need to download the [donwgrader file](https://mega.nz/file/5hlWyaiD#D_NcekRlHJWoABv_FWzOTvpSTTvHM48K8OyBJZLw4v8). If you donwloaded the game from the web or have the original DVD, mostly sure it's the 1.0 version already, so you can skip the downgrade process.
+1-  If your game version is from Steam or Rockstar Games Launcher, you need to download the [donwgrader file](https://mega.nz/file/5hlWyaiD#D_NcekRlHJWoABv_FWzOTvpSTTvHM48K8OyBJZLw4v8). If you downloaded the game from the web or have the original DVD, mostly sure it's the 1.0 version already, so you can skip the downgrade process.
 
 2-Extract the downgrader files for your game root folder.
 ![image](https://github.com/user-attachments/assets/086864dd-3958-4ff8-9e61-4e6d96baee5d)
