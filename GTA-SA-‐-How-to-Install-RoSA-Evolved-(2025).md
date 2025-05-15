@@ -31,17 +31,60 @@ Now your game is downgraded to the 1.0 version.
 ![image](https://github.com/user-attachments/assets/54330ff0-056f-401d-af96-073912bda610)  
 3-Download the [Open Limit Adjuster](https://www.mixmods.com.br/2022/10/open-limit-adjuster/) and extract to modloader folder. Keep in mind that Open Limit Adjuster already comes bundle with the mod "Project 2DFX", so if you use that mod, there's no need to download this.
 ![image](https://github.com/user-attachments/assets/eb4647c9-e649-4bcf-9ae0-030db5155149)  
-4-Download [MixSets](https://www.mixmods.com.br/2022/03/sa-mixsets/) (password: mixmods.com.br) and extract to modloader folder.  
+4-Download [MixSets](https://www.mixmods.com.br/2022/03/sa-mixsets/) (password: mixmods.com.br) and extract to modloader folder. Note that the main thing that MixSets is doing here is increasing the memory streaming of the game.  
 ![image](https://github.com/user-attachments/assets/e89d603b-7e2d-4762-b848-3e70064932e2)  
-Note that the main thing that MixSets is doing here is increasing the memory streaming of the game.    
-5-Open MixSets.ini with [Notepad++](https://notepad-plus-plus.org/downloads/) or the regular windows notepad (by setting notpad to open .ini files or just rename ini to txt, edit, then rename back to ini).
+
+ 5-Open MixSets.ini with [Notepad++](https://notepad-plus-plus.org/downloads/) or the regular windows notepad (by setting notpad to open .ini files or just rename ini to txt, edit, then rename back to ini).
 Search for "StreamMemory" and set as "1024" and optionally you can search for "Anisotropic" and set as 8 or 16, this will put increase the detail of distant textures. Tip: to make searchs on notepad you can hit "CTRL + F" to make a fast search for word names.  
 ![image](https://github.com/user-attachments/assets/9f7a2342-02d4-460a-bce9-64467b819e99)  
 6- Extract RoSA Evolved folders to modloader folder.  
-![image](https://github.com/user-attachments/assets/65f4f63a-db23-419d-9e63-ee8b3042b27d)
+![image](https://github.com/user-attachments/assets/65f4f63a-db23-419d-9e63-ee8b3042b27d)  
 7- Run the game, Go to "OPTIONS" "MODS CONFIGURATION" "MODIFICATIONS" and select RoSA Evolved folder.
 ![image](https://github.com/user-attachments/assets/f110bfd1-f8bf-4c8d-9a3b-8be7f4ba7ea8)  
 8- Decrease the mod priority number, I set as 15, but you can select anything bellow 50.
 ![image](https://github.com/user-attachments/assets/89e4fe71-c6b1-4438-8a9e-0b4b550eb9a2)
 # **9- Quit the game and open again, now RoSA Evolved is installed in your game, enjoy!**
 ![image](https://github.com/user-attachments/assets/86ce4fec-dd6b-4f49-9a29-e28b0e788d76)
+
+# **OPTIONAL BUT RECOMMENDED MODS:**
+[Skygfx Extended](https://www.mixmods.com.br/2024/03/sa-skygfx/)  
+Skygfx brings several graphics related fixes into the game, but the most usefull is dualpass that fixes transparency on textures and stochastic Texturing that is a shader that fixes texture repetitions.  
+![image](https://github.com/user-attachments/assets/32447b52-cf75-4d69-aae5-f32db37bc9ea)  
+The install is just extract the mod folder into the modloader folder.  
+
+Note: On the same page we have "HD details (Mobile_details.txd)" that brings more details in the game textures and "PS2 Vehicles" that has a better metal shader.
+![image](https://github.com/user-attachments/assets/f67db00e-98f1-4b70-973b-82757c520314)  
+
+[Atmosphere Interface Pack](https://www.mixmods.com.br/2021/01/atmosphere-interface-pack-interface-hd/)  
+This is a pack of textures that will improve the visual of the interface of the game.  
+![image](https://github.com/user-attachments/assets/405cc74f-4502-47ff-ae0f-18b7387af604)  
+The install is just extract the mod folder into the modloader folder.  
+
+[Mobile Font Fixed](https://www.mixmods.com.br/2019/12/mobile-font-fixed-fonte-do-gta-sa-mobile-corrigida/)  
+A HD font for the game text.  
+![image](https://github.com/user-attachments/assets/4ba24a52-6e8c-42c0-95fa-7520afccee20)  
+The install is just extract the mod folder into the modloader folder.  
+
+[Loadscreens 4K Definitive](https://www.mixmods.com.br/2021/12/loadscreens-4k-definitive-artworks-widescreen-hd/)  
+A remastered version of the game loadscreens.  
+![image](https://github.com/user-attachments/assets/649c7578-e00c-4a09-a254-a8f2e78f954e)  
+The install is just extract the mod folder into the modloader folder.  
+
+[GTA SA HD Movies Folder](https://www.mixmods.com.br/2020/11/gta-sa-hd-movies-folder-intro-em-hd/)  
+This replaces the intro videos from the game with HD remastered versions.  
+![image](https://github.com/user-attachments/assets/a334017f-260a-4ebb-bdb8-33118c32581e)  
+The install is just extract the mod folder into the game root folder and replace when asked.  
+
+[Project2DFX](https://www.mixmods.com.br/2020/02/sa-project2dfx/)  
+This mod increases the draw distance of the lights and objects from the game. It may have a performance hit if your pc is weak.  
+![image](https://github.com/user-attachments/assets/76b49113-5cf9-426f-bf9d-fef75494e152)  
+The install is just extract the mod folder into the modloader folder. As I said before, this mod comes with "Open Limit Adjuster".  
+
+[Proper Fixes](https://www.mixmods.com.br/2025/01/sa-proper-fixes/)  
+This mod fixes over 5.000 bugs from the game map, also remasters some parts of the map while keeping the original game feeling.  
+![image](https://github.com/user-attachments/assets/f35e395b-ae38-46fb-9305-b318f36dd5d0)  
+The install is just extract the mod folder into the modloader folder. Note that you need to download the version "Proper Fixes - for texture packs" and that the modloader priority number for Proper Fixes must be higher than RoSA, otherwise your game will crash.   
+
+
+
+
