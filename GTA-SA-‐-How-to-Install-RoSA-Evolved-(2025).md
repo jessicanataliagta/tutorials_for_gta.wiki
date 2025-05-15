@@ -20,7 +20,7 @@ Before anything, you need to make sure you have the version 1.0 of the game. If 
 ![image](https://github.com/user-attachments/assets/9f7a2342-02d4-460a-bce9-64467b819e99)  
 4- Extract RoSA Evolved folders to ModLoader folder.  
 ![image](https://github.com/user-attachments/assets/65f4f63a-db23-419d-9e63-ee8b3042b27d)  
-5- Run the game, Go to "OPTIONS" "MODS CONFIGURATION" "MODIFICATIONS" and select RoSA Evolved folder.
+5- Run the game, Go to "OPTIONS" "MOD CONFIGURATION" "MODIFICATIONS" and select RoSA Evolved folder.
 ![image](https://github.com/user-attachments/assets/f110bfd1-f8bf-4c8d-9a3b-8be7f4ba7ea8)  
 6- Decrease the mod priority number, I set as 15, but you can select anything bellow 50.  
 To decrease the number, just put the mouse on top of "PRIORITY" and hit your keyboard left arrow.  
