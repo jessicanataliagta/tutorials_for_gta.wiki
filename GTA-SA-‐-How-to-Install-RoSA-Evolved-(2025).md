@@ -19,6 +19,8 @@ I don't reply messages and comments on the public pages. You can talk with me an
 # **Very important notes**
 - The mod is made for the original version of the game, not for the mobile, definitive edition or console versions.  
 
+- To zoom on the images of this page you can zoom on your web browser (ctrl and "+" at same time) or click with left mouse button on top of the image and hit to open in a new tab.  
+
 - Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid steam or rockstar launcher reseting the game files.  
 ![image](https://github.com/user-attachments/assets/57ee7175-345f-45ec-a9f0-208ee23542c9)  
 
