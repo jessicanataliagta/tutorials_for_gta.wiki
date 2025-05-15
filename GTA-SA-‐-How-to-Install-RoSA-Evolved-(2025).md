@@ -17,12 +17,12 @@ You can get the mod and have more details about it on the [official mod page](ht
 If the text tutorial, video tutorial and the readme files still didn't solved your issue, you can ask for help on [MixMods discord server](https://www.mixmods.com.br/2021/01/discord-mixmods/).
 I don't reply messages and comments on the public pages. You can talk with me and others on [RoSA page](https://discord.com/channels/793480791509565440/1106324022444175401) or in the [help channel](https://discord.com/channels/793480791509565440/796118450439061514) on discord.
 # **Very important notes**
+- The mod is made for the original version of the game, not for the mobile, definitive edition or console versions.  
+
 - Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid steam or rockstar launcher reseting the game files.  
 ![image](https://github.com/user-attachments/assets/57ee7175-345f-45ec-a9f0-208ee23542c9)  
 
 - You **NEED** to install the mod in a clean/fresh install of the game, you can put more mods on top of it later. If you install it into a game that already has mods, it can potentially lead to issues down the road. The install process is very easy and consists in basically extract files into the game folder. But you need to follow everything carefully and with attention.  
-
-- The mod is made for the original version of the game, not for the mobile, definitive edition or console versions.  
 
 - There is a tutorial for SAMP at bottom of this page. And it's not possible to run the mod on MTA because of their memory limits.  
 
