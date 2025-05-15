@@ -1,12 +1,12 @@
 # **Where to buy the game?**
-Rockstar is only selling the game on their storepage in a pack with the original trilogy, you can buy [here](https://store.rockstargames.com/game/buy-grand-theft-auto-the-trilogy).  
+Rockstar is only selling the game on their store page in a pack with the original trilogy, you can buy [here](https://store.rockstargames.com/game/buy-grand-theft-auto-the-trilogy).  
 
 # **If you have the original game DVD disc**
 If you have the original game DVD disc but don't have a DVD reader on your computer, you can buy a USB dvd reader.
 ![image](https://github.com/user-attachments/assets/5c6ce77c-4dd7-4dfd-bf96-2ce396d1a876)  
 
 
-If you have a original DVD disc of the game but don't have a DVD reader on your computer or your DVD is too scratched (a very common situation), you can get a copy of the original DVD on "Miscellaneous-C" blog. Note it comes as a .ISO file, in recent versions of Windows 10 and above windows can open .iso by default, if you are in a older version, you need a .ISO reader app like [dtLite](https://www.daemon-tools.cc/por/home).  
+If you have an original DVD disc of the game but don't have a DVD reader on your computer or your DVD is too scratched (a very common situation), you can get a copy of the original DVD on "Miscellaneous-C" blog. Note it comes as a .ISO file, in recent versions of Windows 10 and above windows can open .iso by default, if you are in a older version, you need a .ISO reader app like [dtLite](https://www.daemon-tools.cc/por/home).  
 ![image](https://github.com/user-attachments/assets/761fe2fc-2267-49dd-b795-76d32dd2465f)  
 
 
@@ -14,14 +14,14 @@ If you have a original DVD disc of the game but don't have a DVD reader on your 
 # **Where to get the mod?**
 You can get the mod and have more details about it on the [official mod page](https://www.mixmods.com.br/2023/07/rosa-project-evolved-remaster-texturas-hd/) on MixMods website.
 # **Where to get support regarding the mod??**
-If the text tutorial, video tutorial and the readme files still didn't solved your issue, you can ask for help on [MixMods discord server](https://www.mixmods.com.br/2021/01/discord-mixmods/).
-I don't reply messages and comments on the public pages. You can talk with me and others on [RoSA page](https://discord.com/channels/793480791509565440/1106324022444175401) or in the [help channel](https://discord.com/channels/793480791509565440/796118450439061514) on MixMods discord server, there is better because we can talk in real time, so it's way faster to solve your issues. I don't aceept friend invites on discord, so just talk to me on the public pages of the server.  
+If the text tutorial, video tutorial and the readme files still didn't solve your issue, you can ask for help on [MixMods discord server](https://www.mixmods.com.br/2021/01/discord-mixmods/).
+I don't reply messages and comments on the public pages. You can talk with me and others on [RoSA page](https://discord.com/channels/793480791509565440/1106324022444175401) or in the [help channel](https://discord.com/channels/793480791509565440/796118450439061514) on MixMods discord server, there is better because we can talk in real time, so it's way faster to solve your issues. I don't accept friend invites on discord, so just talk to me on the public pages of the server.  
 # **Very important notes**
 - The mod is made for the original version of the game, not for the mobile, definitive edition or console versions.  
 
 - To zoom on the images of this page you can zoom on your web browser (ctrl and "+" at same time) or click with left mouse button on top of the image and hit to open in a new tab.  
 
-- Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid Steam or Rockstar Launcher reseting the game files.  
+- Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid Steam or Rockstar Launcher resetting the game files.  
 ![image](https://github.com/user-attachments/assets/57ee7175-345f-45ec-a9f0-208ee23542c9)  
 
 - You **NEED** to install the mod in a clean/fresh install of the game, you can put more mods on top of it later. If you install it into a game that already has mods, it can potentially lead to issues down the road. The install process is very easy and consists in basically extract files into the game folder. But you need to follow everything carefully and with attention.  
@@ -33,7 +33,7 @@ I don't reply messages and comments on the public pages. You can talk with me an
 Before anything, you need to make sure you have the version 1.0 of the game, because all mods are based on that version. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game.
 
 # DOWNGRADING YOUR GAME VERSION
-1-  If your game version is from Steam or Rockstar Games Launcher, you need to download the [donwgrader file](https://mega.nz/file/5hlWyaiD#D_NcekRlHJWoABv_FWzOTvpSTTvHM48K8OyBJZLw4v8). If you downloaded the game from the web or have the original DVD, mostly sure it's the 1.0 version already, so you can skip the downgrade process.
+1-  If your game version is from Steam or Rockstar Games Launcher, you need to download the [downgrader file](https://mega.nz/file/5hlWyaiD#D_NcekRlHJWoABv_FWzOTvpSTTvHM48K8OyBJZLw4v8). If you downloaded the game from the web or have the original DVD, mostly sure it's the 1.0 version already, so you can skip the downgrade process.
 
 2-Extract the downgrader files for your game root folder.
 ![image](https://github.com/user-attachments/assets/086864dd-3958-4ff8-9e61-4e6d96baee5d)
