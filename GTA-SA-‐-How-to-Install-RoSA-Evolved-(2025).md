@@ -46,7 +46,7 @@ Now your game is downgraded to the 1.0 version.
 ![image](https://github.com/user-attachments/assets/e89d603b-7e2d-4762-b848-3e70064932e2)  
 
  5-Open MixSets.ini with [Notepad++](https://notepad-plus-plus.org/downloads/) or the regular windows notepad (by setting notpad to open .ini files or just rename ini to txt, edit, then rename back to ini).
-Search for "StreamMemory" and set as "1024" and optionally you can search for "Anisotropic" and set as 8 or 16, this will put increase the detail of distant textures. Tip: to make searchs on notepad you can hit "CTRL + F" to make a fast search for word names.  
+Search for "StreamMemory" and set as "1024" and optionally you can search for "Anisotropic" and set as 8 or 16, this will put increase the detail of distant textures. Tip: to make searchs on notepad you can hit "CTRL + F" to make a fast search for words.  
 ![image](https://github.com/user-attachments/assets/9f7a2342-02d4-460a-bce9-64467b819e99)  
 6- Extract RoSA Evolved folders to modloader folder.  
 ![image](https://github.com/user-attachments/assets/65f4f63a-db23-419d-9e63-ee8b3042b27d)  
