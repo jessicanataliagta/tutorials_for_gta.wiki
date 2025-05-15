@@ -72,7 +72,7 @@ Skygfx brings several graphics related fixes into the game, but the most usefull
 ![image](https://github.com/user-attachments/assets/32447b52-cf75-4d69-aae5-f32db37bc9ea)  
 The install is just extract the mod folder into the modloader folder.  
 
-Note: On the same page we have "HD details (Mobile_details.txd)" that brings more details in the game textures and "PS2 Vehicles" that has a better metal shader.
+Note: On the same page we have "HD details (Mobile_details.txd)" that brings more details in the game textures and "PS2 Vehicles" that has a better metal shader.  
 ![image](https://github.com/user-attachments/assets/f67db00e-98f1-4b70-973b-82757c520314)  
 
 [Atmosphere Interface Pack](https://www.mixmods.com.br/2021/01/atmosphere-interface-pack-interface-hd/)  
