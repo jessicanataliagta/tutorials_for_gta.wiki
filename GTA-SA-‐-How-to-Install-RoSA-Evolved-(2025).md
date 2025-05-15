@@ -1,43 +1,34 @@
- # **Very important notes**
-- The mod is made for the original version of the game, not for the mobile, definitive edition or console versions.  
-
-- To zoom on the images of this page you can zoom on your web browser (ctrl and "+" at same time) or click with left mouse button on top of the image and hit to open in a new tab.  
-
+ # **Important notes**
 - Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid Steam or Rockstar Launcher resetting the game files.  
 ![image](https://github.com/user-attachments/assets/57ee7175-345f-45ec-a9f0-208ee23542c9)  
 
-- You **NEED** to install the mod in a clean/fresh install of the game, you can put more mods on top of it later. If you install it into a game that already has mods, it can potentially lead to issues down the road. the installation process is very easy and consists in basically extract files into the game folder. But you need to follow everything carefully and with attention.  
+- You **NEED** to install the mod in a clean/fresh install of the game, you can put more mods on top of it later.  
 
-- There is a tutorial for SAMP at bottom of this page. And it's not possible to run the mod on MTA because of their memory limits.  
-
-- I do have plans to make a light version of the mod with textures with only double resolution in relation with the originals, I don't have time to do it now, but don't worry, I will leave a note here when it's avalible.  
+- There is a tutorial for SAMP at bottom of this page. And it's not possible to run the mod on MTA. 
 
 ***
 
-Before anything, you need to make sure you have the version 1.0 of the game, because all mods are based on that version. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game. 
+Before anything, you need to make sure you have the version 1.0 of the game. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game. You can downgrade with [this](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-downgrade-your-game-to-version-1.0) or [this](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).  
 
 
 # INSTALLING ROSA EVOLVED INTO YOUR GAME
-1-Delete the game .exe file.  
-![image](https://github.com/user-attachments/assets/ef2ac928-9468-4066-b0c5-c132dd7924b5)  
-2-Download the [Essentials pack](https://www.mixmods.com.br/2019/06/sa-essentials-pack/) and extract into your game's root folder, replace files if asked.  
+1-Download the [Essentials pack](https://www.mixmods.com.br/2019/06/sa-essentials-pack/) and extract into your game's root folder, replace files when asked.  
 ![image](https://github.com/user-attachments/assets/54330ff0-056f-401d-af96-073912bda610)  
-3-Download the [Open Limit Adjuster](https://www.mixmods.com.br/2022/10/open-limit-adjuster/) and extract to ModLoader folder. Keep in mind that Open Limit Adjuster already comes bundle with the mod "Project 2DFX", so if you use that mod, there's no need to download this.
+2-Download the [Open Limit Adjuster](https://www.mixmods.com.br/2022/10/open-limit-adjuster/) and extract to ModLoader folder. Keep in mind that Open Limit Adjuster already comes bundle with the mod "Project 2DFX", so if you use that mod, there's no need to download this.
 ![image](https://github.com/user-attachments/assets/eb4647c9-e649-4bcf-9ae0-030db5155149)  
-4-Download [MixSets](https://www.mixmods.com.br/2022/03/sa-mixsets/) (password: mixmods.com.br) and extract to ModLoader folder. Note that the main thing that MixSets is doing here is increasing the memory streaming of the game. Your AV might block the file, but don't worry, MixSets was made by MixMods owner, its open source and safe to use. If you still don't trust, you can use another mod to increase the game memory streaming, like "MemoryAvailable = 1024" on open limit adjuster .INI (although I never used it to increase memory in my game).  
+3-Download [MixSets](https://www.mixmods.com.br/2022/03/sa-mixsets/) (password: mixmods.com.br) and extract to ModLoader folder. Note that the main thing that MixSets is doing here is increasing the memory streaming of the game. Your AV might block the file, but don't worry, MixSets was made by MixMods owner, its open source and safe to use. If you still don't trust, you can use another mod to increase the game memory streaming, like "MemoryAvailable = 1024" on open limit adjuster .INI (although I never used it to increase memory in my game).  
 ![image](https://github.com/user-attachments/assets/e89d603b-7e2d-4762-b848-3e70064932e2)  
-
- 5-Open MixSets.ini with [Notepad++](https://notepad-plus-plus.org/downloads/) or the regular windows notepad (by setting notepad to open .ini files or just rename ini to txt, edit, then rename back to ini).
+4-Open MixSets.ini with [Notepad++](https://notepad-plus-plus.org/downloads/) or the regular windows notepad (by setting notepad to open .ini files or just rename ini to txt, edit, then rename back to ini).
 Search for "StreamMemory" and set as "1024" and optionally you can search for "Anisotropic" and set as 8 or 16, this will put increase the detail of distant textures. Tip: to make searches on notepad you can hit "CTRL + F" to make a fast search for words.  
 ![image](https://github.com/user-attachments/assets/9f7a2342-02d4-460a-bce9-64467b819e99)  
-6- Extract RoSA Evolved folders to ModLoader folder.  
+5- Extract RoSA Evolved folders to ModLoader folder.  
 ![image](https://github.com/user-attachments/assets/65f4f63a-db23-419d-9e63-ee8b3042b27d)  
-7- Run the game, Go to "OPTIONS" "MODS CONFIGURATION" "MODIFICATIONS" and select RoSA Evolved folder.
+6- Run the game, Go to "OPTIONS" "MODS CONFIGURATION" "MODIFICATIONS" and select RoSA Evolved folder.
 ![image](https://github.com/user-attachments/assets/f110bfd1-f8bf-4c8d-9a3b-8be7f4ba7ea8)  
-8- Decrease the mod priority number, I set as 15, but you can select anything bellow 50.  
+7- Decrease the mod priority number, I set as 15, but you can select anything bellow 50.  
 To decrease the number, just put the mouse on top of "PRIORITY" and hit your keyboard left arrow.  
 ![image](https://github.com/user-attachments/assets/89e4fe71-c6b1-4438-8a9e-0b4b550eb9a2)
-# **9- Quit the game and open again, now RoSA Evolved is installed in your game, enjoy!**
+# **8- Quit the game and open again, now RoSA Evolved is installed in your game, enjoy!**
 ![image](https://github.com/user-attachments/assets/86ce4fec-dd6b-4f49-9a29-e28b0e788d76)
 If your game crashes or have other issues, you certainly made a mistake (like forgetting to increase the game memory on mixsets etc), as I said at beginning of the tutorial, you need to  do the process with attention. Go back and do the process again with more attention or go on mixmods discord to get support.  
 
