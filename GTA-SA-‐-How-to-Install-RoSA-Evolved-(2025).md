@@ -15,7 +15,7 @@ If you have a original DVD disc of the game but don't have a DVD reader on your 
 You can get the mod and have more details about it on the [official mod page](https://www.mixmods.com.br/2023/07/rosa-project-evolved-remaster-texturas-hd/) on MixMods website.
 # **Where to get support regarding the mod??**
 If the text tutorial, video tutorial and the readme files still didn't solved your issue, you can ask for help on [MixMods discord server](https://www.mixmods.com.br/2021/01/discord-mixmods/).
-I don't reply messages and comments on the public pages. You can talk with me and others on [RoSA page](https://discord.com/channels/793480791509565440/1106324022444175401) or in the [help channel](https://discord.com/channels/793480791509565440/796118450439061514) on discord.
+I don't reply messages and comments on the public pages. You can talk with me and others on [RoSA page](https://discord.com/channels/793480791509565440/1106324022444175401) or in the [help channel](https://discord.com/channels/793480791509565440/796118450439061514) on discord, there is better because we can talk in real time, so it's way faster to solve your issues.  
 # **Very important notes**
 - The mod is made for the original version of the game, not for the mobile, definitive edition or console versions.  
 
