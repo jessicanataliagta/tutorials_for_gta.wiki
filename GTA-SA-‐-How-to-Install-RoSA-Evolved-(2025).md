@@ -28,6 +28,8 @@ I don't reply messages and comments on the public pages. You can talk with me an
 
 - There is a tutorial for SAMP at bottom of this page. And it's not possible to run the mod on MTA because of their memory limits.  
 
+- I do have plans to make a light version of the mod with textures with only double resolution in relation with the originals, I don't have time to do it now, but don't worry, I will leave a note here when it's avalible.  
+
 ***
 
 Before anything, you need to make sure you have the version 1.0 of the game, because all mods are based on that version. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game.
