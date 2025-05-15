@@ -20,7 +20,7 @@ I don't reply messages and comments on the public pages. You can talk with me an
 - Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid steam or rockstar launcher reseting the game files.  
 ![image](https://github.com/user-attachments/assets/57ee7175-345f-45ec-a9f0-208ee23542c9)  
 
-- It's also highly recommended that you install the mod in a clean/fresh install of the game, you can put more mods on top of it later.
+- You **NEED** to install the mod in a clean/fresh install of the game, you can put more mods on top of it later. If you install it into a game that already has mods, it can potentially lead to issues down the road. The install process is very easy and consists in basically extract files into the game folder. But you need to follow everything carefully and with attention.  
 
 ***
 
@@ -57,6 +57,7 @@ To decrease the number, just put the mouse on top of "PRIORITY" and hit your key
 ![image](https://github.com/user-attachments/assets/89e4fe71-c6b1-4438-8a9e-0b4b550eb9a2)
 # **9- Quit the game and open again, now RoSA Evolved is installed in your game, enjoy!**
 ![image](https://github.com/user-attachments/assets/86ce4fec-dd6b-4f49-9a29-e28b0e788d76)
+If your game crashes or have other issues, you certanly made a mistake (like forgetting to increase the game memory on mixsets etc), as I said at begin of the tutorial, you need to  do the process with attention.
 
 # **OPTIONAL BUT RECOMMENDED MODS:**
 [Skygfx Extended](https://www.mixmods.com.br/2024/03/sa-skygfx/)  
