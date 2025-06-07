@@ -14,7 +14,7 @@ Before anything, you need to make sure you have the version 1.0 of the game. If 
 # INSTALLING ROSA EVOLVED INTO YOUR GAME
 1-Download the [Essentials pack](https://www.mixmods.com.br/2019/06/sa-essentials-pack/) and extract into your game's root folder, replace files when asked.  
 ![image](https://github.com/user-attachments/assets/54330ff0-056f-401d-af96-073912bda610)  
-2-Download [MixSets](https://www.mixmods.com.br/2022/03/sa-mixsets/) (password: mixmods.com.br) and extract to ModLoader folder. Your AV might block the file, but don't worry, MixSets was made by MixMods owner, its open source and safe to use. If you still don't trust, you can set "MemoryAvailable = 1024" on [Open Limit Adjuster](https://www.mixmods.com.br/2022/10/open-limit-adjuster/).  
+2-Download [MixSets](https://www.mixmods.com.br/2022/03/sa-mixsets/) (password: mixmods.com.br) and extract to ModLoader folder. Your AV might block the file, but don't worry, MixSets was made by MixMods owner, its [open source](https://github.com/JuniorDjjr/SA-MixSets) and safe to use. If you still don't trust, you can set "MemoryAvailable = 1024" on [Open Limit Adjuster](https://www.mixmods.com.br/2022/10/open-limit-adjuster/) or use [Improved Streaming](https://www.mixmods.com.br/2022/04/improved-streaming/) with the .ini made for RoSA (on the settings folder).  
 ![image](https://github.com/user-attachments/assets/e89d603b-7e2d-4762-b848-3e70064932e2)  
 3-Open MixSets.ini with windows notepad, search for "StreamMemory" and set as "1024" and optionally you can search for "Anisotropic" and set as 8 or 16.      
 ![image](https://github.com/user-attachments/assets/9f7a2342-02d4-460a-bce9-64467b819e99)  
