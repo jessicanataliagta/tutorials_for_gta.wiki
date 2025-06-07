@@ -8,7 +8,7 @@
 
 ***
 
-Before anything, you need to make sure you have the version 1.0 of the game. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game. You can downgrade with [this](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-downgrade-your-game-to-version-1.0) or [this](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).  
+You need to make sure you have the version 1.0 of the game. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game. You can downgrade with [this](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-downgrade-your-game-to-version-1.0) or [this](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).  
 
 
 # INSTALLING ROSA EVOLVED INTO YOUR GAME
