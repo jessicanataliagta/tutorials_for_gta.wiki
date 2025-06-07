@@ -1,15 +1,19 @@
- # **Important notes**
+ # **Very important:**
 - Rename your game folder to "Grand Theft Auto San Andreas - Modded" to avoid Steam or Rockstar Launcher resetting the game files.  
 ![image](https://github.com/user-attachments/assets/57ee7175-345f-45ec-a9f0-208ee23542c9)  
 
-- You **NEED** to install the mod in a clean/fresh install of the game, you can put more mods on top of it later.  
+- You need to make sure you have the version 1.0 of the game. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game. You can downgrade with [this](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-downgrade-your-game-to-version-1.0) or [this](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).  
 
-- There is a tutorial for SAMP at bottom of the page. It's not possible to use the mod on MTA. 
+- The mod works on SAMP, more info at bottom of the page. It's not possible to use the mod on MTA. 
+
+- If you get a error on "ImgLimitAdjuster.asi", that's because you are running the wrong executable file from the game. You need to run "gta_sa.exe" that comes in the essentials pack.  
+
+- If even with a proper installation you get crashes, there's probably something wrong in your modloader cache folder. Press the key Windows  R and write this: %localappdata%/modloader   
+Then press enter and delete the folders inside the that modloader folder.  
+
+- If your game keeps crashing no matter what you do. You can try to install the mod in a clean/fresh install of the game. 
 
 ***
-
-You need to make sure you have the version 1.0 of the game. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game. You can downgrade with [this](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-downgrade-your-game-to-version-1.0) or [this](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).  
-
 
 # INSTALLING ROSA EVOLVED INTO YOUR GAME
 1-Download the [Essentials pack](https://www.mixmods.com.br/2019/06/sa-essentials-pack/) and extract into your game's root folder, replace files when asked.  
