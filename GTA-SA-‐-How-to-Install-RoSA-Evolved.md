@@ -1,9 +1,9 @@
  # **Very important:**
-- You need to make sure you have the version 1.0 of the game. If your game version is from Steam or Rockstar Games Launcher, then you need to downgrade the game. You can downgrade with [this](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-downgrade-your-game-to-version-1.0) or [this](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).  
+- You need to make sure you have the version 1.0 of the game. If your game version is from Steam or Rockstar Games Launcher you can downgrade with [this](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-downgrade-your-game-to-version-1.0) or [this](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).  
 
-- The mod works on SAMP, more info at bottom of the page. It's not possible to use the mod on MTA. 
+- The mod works on SAMP, [see here](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-Install-RoSA-Evolved#how-to-use-rosa-project-evolved-in-samp). It's not possible to use the mod on MTA. 
 
-- If you get a error on "ImgLimitAdjuster.asi", that's because you are running the wrong executable file from the game. You need to run "gta_sa.exe" that comes in the essentials pack.  
+- If you get a error on "ImgLimitAdjuster.asi", you are running the wrong executable file. You need to run "gta_sa.exe" that comes in the essentials pack.  
 
 - If even with a proper installation you get crashes, there's probably something wrong in your modloader cache folder. Press the key Windows  R and write this: %localappdata%/modloader   
 Then press enter and delete the folders inside the that modloader folder.  
