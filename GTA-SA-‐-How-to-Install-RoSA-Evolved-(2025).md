@@ -27,9 +27,10 @@ If your game crashes or have other issues, you certainly made a mistake (like fo
 
 # **How to use RoSA Project Evolved with Proper Fixes mod** 
 To use RoSA and [Proper Fixes](https://www.mixmods.com.br/2025/01/sa-proper-fixes/) you need to download Proper Fixes version made for RoSA.
-You also need to go to modloader.ini in your modloader folder, open it with windows notepad and put the line:
+You also need to go to modloader.ini in your modloader folder, open it with windows notepad and put the line:  
 Proper Fixes = 60  
-![image](https://github.com/user-attachments/assets/2eb7b7da-35d3-4310-96af-68a6e6f90a24)  
+![image](https://github.com/user-attachments/assets/2eb7b7da-35d3-4310-96af-68a6e6f90a24) 
+You can learn more about modloader priority [here](https://www.mixmods.com.br/2015/07/tutorial-dicas-tudo-sobre-modloader-gta/#Priority).  
 
 
 # **How to use RoSA Project Evolved in Samp**  
