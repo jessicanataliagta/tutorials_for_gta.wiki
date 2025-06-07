@@ -7,7 +7,7 @@
 
 - If even with a proper installation you get crashes. Press the key Windows  R and write this:  
 %localappdata%/modloader   
-Then press enter and delete the folders inside the that modloader cache folder.  
+Then press enter and delete all folders inside the modloader cache folder.  
 
 - If your game keeps crashing no matter what you do. You can try install the mod in a clean/fresh install of the game. 
 
