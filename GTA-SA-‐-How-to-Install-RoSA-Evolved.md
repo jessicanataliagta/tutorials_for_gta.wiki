@@ -1,14 +1,15 @@
  # **Very important:**
-- You need to make sure you have the version 1.0 of the game. If your game version is from Steam or Rockstar Games Launcher you can downgrade with [this](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-downgrade-your-game-to-version-1.0) or [this](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).  
+- You need version 1.0 of the game. If your game is from Steam or Rockstar Games Launcher you can downgrade with [this](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-downgrade-your-game-to-version-1.0) or [this](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).  
 
 - The mod works on SAMP, [see here](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-Install-RoSA-Evolved#how-to-use-rosa-project-evolved-in-samp). It's not possible to use the mod on MTA. 
 
 - If you [get a error](https://i.imgur.com/dip6vgw.png) on "ImgLimitAdjuster.asi", you are running the wrong executable file. You need to run "gta_sa.exe" that comes in the essentials pack.  
 
-- If even with a proper installation you get crashes, there's probably something wrong in your modloader cache folder. Press the key Windows  R and write this: %localappdata%/modloader   
-Then press enter and delete the folders inside the that modloader folder.  
+- If even with a proper installation you get crashes. Press the key Windows  R and write this:  
+%localappdata%/modloader   
+Then press enter and delete the folders inside the that modloader cache folder.  
 
-- If your game keeps crashing no matter what you do. You can try to install the mod in a clean/fresh install of the game. 
+- If your game keeps crashing no matter what you do. You can try install the mod in a clean/fresh install of the game. 
 
 ***
 
@@ -28,7 +29,6 @@ Note: [The ImgLimitAdjuster.asi error](https://i.imgur.com/dip6vgw.png) is cause
 
 # **Now RoSA Evolved is installed in your game, enjoy!**
 ![image](https://github.com/user-attachments/assets/86ce4fec-dd6b-4f49-9a29-e28b0e788d76)
-If your game crashes or have other issues, you certainly made a mistake (like forgetting to increase the game memory on mixsets etc), Go back and do the process again with more attention or go on mixmods discord to get support.  
 
 # **How to use RoSA Project Evolved with Proper Fixes mod** 
 To use RoSA and [Proper Fixes](https://www.mixmods.com.br/2025/01/sa-proper-fixes/) you need to download Proper Fixes version made for RoSA.
