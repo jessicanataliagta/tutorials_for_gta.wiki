@@ -3,7 +3,7 @@
 
 - The mod works on SAMP, [see here](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-‐-How-to-Install-RoSA-Evolved#how-to-use-rosa-project-evolved-in-samp). It's not possible to use the mod on MTA. 
 
-- If you get a error on "ImgLimitAdjuster.asi", you are running the wrong executable file. You need to run "gta_sa.exe" that comes in the essentials pack.  
+- If you [get a error](https://i.imgur.com/dip6vgw.png) on "ImgLimitAdjuster.asi", you are running the wrong executable file. You need to run "gta_sa.exe" that comes in the essentials pack.  
 
 - If even with a proper installation you get crashes, there's probably something wrong in your modloader cache folder. Press the key Windows  R and write this: %localappdata%/modloader   
 Then press enter and delete the folders inside the that modloader folder.  
