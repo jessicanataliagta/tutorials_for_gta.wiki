@@ -4,7 +4,7 @@
 
 - You **NEED** to install the mod in a clean/fresh install of the game, you can put more mods on top of it later.  
 
-- There is a tutorial for SAMP at bottom of this page. And it's not possible to run the mod on MTA. 
+- There is a tutorial for SAMP at bottom of the page. It's not possible to run the mod on MTA. 
 
 ***
 
