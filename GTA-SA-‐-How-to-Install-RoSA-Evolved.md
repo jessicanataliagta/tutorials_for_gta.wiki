@@ -31,8 +31,7 @@ Note: [The ImgLimitAdjuster.asi error](https://i.imgur.com/dip6vgw.png) is cause
 ![image](https://github.com/user-attachments/assets/86ce4fec-dd6b-4f49-9a29-e28b0e788d76)
 
 # **How to use RoSA Project Evolved with Proper Fixes mod** 
-To use RoSA and [Proper Fixes](https://www.mixmods.com.br/2025/01/sa-proper-fixes/) you need to download Proper Fixes version made for RoSA.
-You also need to go to modloader.ini in your modloader folder, open it with windows notepad and put the line:  
+To use RoSA and [Proper Fixes](https://www.mixmods.com.br/2025/01/sa-proper-fixes/) **you need to download the version "Proper Fixes - for RoSA Evolved" and the ModLoader priority number for Proper Fixes must be higher than RoSA, otherwise your game will crash.** So go to modloader.ini in your modloader folder, open it with windows notepad and put the line:  
 Proper Fixes = 60  
 ![image](https://github.com/user-attachments/assets/2eb7b7da-35d3-4310-96af-68a6e6f90a24)   
 You can learn more about modloader priority [here](https://www.mixmods.com.br/2015/07/tutorial-dicas-tudo-sobre-modloader-gta/#Priority).  
@@ -43,10 +42,4 @@ Since the 15 july 2025 version of the mod, the SAMP necessary files are already 
 [Here](https://i.imgur.com/IGrx0Pv.jpeg) you can see a image of the mod running on SAMP.  
 
 # **OPTIONAL BUT RECOMMENDED MODS:**
-* [Skygfx Extended](https://www.mixmods.com.br/2024/03/sa-skygfx/)  | [Atmosphere Interface Pack](https://www.mixmods.com.br/2021/01/atmosphere-interface-pack-interface-hd/)  | [Mobile Font Fixed](https://www.mixmods.com.br/2019/12/mobile-font-fixed-fonte-do-gta-sa-mobile-corrigida/)   | [Loadscreens 4K Definitive](https://www.mixmods.com.br/2021/12/loadscreens-4k-definitive-artworks-widescreen-hd/)   | [GTA SA HD Movies Folder](https://www.mixmods.com.br/2020/11/gta-sa-hd-movies-folder-intro-em-hd/)   | [Project2DFX](https://www.mixmods.com.br/2020/02/sa-project2dfx/)  | [Improved Streaming](https://www.mixmods.com.br/2022/04/improved-streaming/)  | [Graphics Tweaker](https://www.mixmods.com.br/2022/09/graphicstweaker/)
-* [Proper Fixes](https://www.mixmods.com.br/2025/01/sa-proper-fixes/)  
-**Note that you need to download the version "Proper Fixes - for RoSA Evolved" and that the ModLoader priority number for Proper Fixes must be higher than RoSA, otherwise your game will crash.**   
-
-
-
-
+* [Skygfx Extended](https://www.mixmods.com.br/2024/03/sa-skygfx/)  | [Atmosphere Interface Pack](https://www.mixmods.com.br/2021/01/atmosphere-interface-pack-interface-hd/)  | [Mobile Font Fixed](https://www.mixmods.com.br/2019/12/mobile-font-fixed-fonte-do-gta-sa-mobile-corrigida/)   | [Loadscreens 4K Definitive](https://www.mixmods.com.br/2021/12/loadscreens-4k-definitive-artworks-widescreen-hd/)   | [GTA SA HD Movies Folder](https://www.mixmods.com.br/2020/11/gta-sa-hd-movies-folder-intro-em-hd/)   | [Project2DFX](https://www.mixmods.com.br/2020/02/sa-project2dfx/)  | [Improved Streaming](https://www.mixmods.com.br/2022/04/improved-streaming/)  | [Graphics Tweaker](https://www.mixmods.com.br/2022/09/graphicstweaker/)  | [Proper Fixes](https://www.mixmods.com.br/2025/01/sa-proper-fixes/)    
