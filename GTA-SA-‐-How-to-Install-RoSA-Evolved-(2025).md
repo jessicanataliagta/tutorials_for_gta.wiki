@@ -1,5 +1,5 @@
  # **Important notes**
-- Rename your game folder for something like "Grand Theft Auto San Andreas - Modded" to avoid Steam or Rockstar Launcher resetting the game files.  
+- Rename your game folder to "Grand Theft Auto San Andreas - Modded" to avoid Steam or Rockstar Launcher resetting the game files.  
 ![image](https://github.com/user-attachments/assets/57ee7175-345f-45ec-a9f0-208ee23542c9)  
 
 - You **NEED** to install the mod in a clean/fresh install of the game, you can put more mods on top of it later.  
