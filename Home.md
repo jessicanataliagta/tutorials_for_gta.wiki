@@ -1,5 +1,3 @@
-INDEX of tutorials:  
-
 **TUTORIALS FOR INSTALLING MODS:**  
 [GTA SA ‐ How to Install RoSA Evolved (2025)](https://github.com/jessicanataliagta/tutorials_for_gta/wiki/GTA-SA-%E2%80%90-How-to-Install-RoSA-Evolved-%E2%80%90-2025)    
 
