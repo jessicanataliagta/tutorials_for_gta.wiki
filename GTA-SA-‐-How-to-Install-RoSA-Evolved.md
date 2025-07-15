@@ -38,8 +38,7 @@ You can learn more about modloader priority [here](https://www.mixmods.com.br/20
 
 
 # **How to use RoSA Project Evolved in Samp**  
-Since the 15 july 2025 version of the mod, the SAMP necessary files are already available inside the mod. You only need to download [ModdedSAA](https://www.mixmods.com.br/2020/01/moddedsaa-carregar-arquivos-bloqueados-no-samp/#) and the mod will work. (For public release version, get the files [here](https://www.mediafire.com/file/nukrrklxt7vgozg/SAMP_CONFIG_FILES.7z/file))  
-[Here](https://i.imgur.com/IGrx0Pv.jpeg) you can see a image of the mod running on SAMP.  
+Check the "(For SAMP)" folder.  
 
 # **OPTIONAL BUT RECOMMENDED MODS:**
 * [Skygfx Extended](https://www.mixmods.com.br/2024/03/sa-skygfx/)  | [Atmosphere Interface Pack](https://www.mixmods.com.br/2021/01/atmosphere-interface-pack-interface-hd/)  | [Mobile Font Fixed](https://www.mixmods.com.br/2019/12/mobile-font-fixed-fonte-do-gta-sa-mobile-corrigida/)   | [Loadscreens 4K Definitive](https://www.mixmods.com.br/2021/12/loadscreens-4k-definitive-artworks-widescreen-hd/)   | [GTA SA HD Movies Folder](https://www.mixmods.com.br/2020/11/gta-sa-hd-movies-folder-intro-em-hd/)   | [Project2DFX](https://www.mixmods.com.br/2020/02/sa-project2dfx/)  | [Improved Streaming](https://www.mixmods.com.br/2022/04/improved-streaming/)  | [Graphics Tweaker](https://www.mixmods.com.br/2022/09/graphicstweaker/)  | [Proper Fixes](https://www.mixmods.com.br/2025/01/sa-proper-fixes/)    
